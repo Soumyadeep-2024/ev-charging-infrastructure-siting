@@ -1,0 +1,240 @@
+grid_id,area_km2,poi_count,poi_density,density_category
+6,0.28858898060517013,0,0,No Mapped POIs
+7,0.7202877353286445,0,0,No Mapped POIs
+8,0.4478872116557658,4,8.93,High Density
+9,0.47939527741086485,1,2.09,Low Density
+12,0.2605371153320428,0,0,No Mapped POIs
+13,0.16540028414556385,0,0,No Mapped POIs
+14,0.5298053095732872,1,1.89,Low Density
+15,0.7177917198213637,1,1.39,Low Density
+16,0.15068399570301175,0,0,No Mapped POIs
+30,0.33494382140948437,0,0,No Mapped POIs
+31,1,0,0,No Mapped POIs
+32,1,3,3,Moderate Density
+33,0.9992845458953157,0,0,No Mapped POIs
+34,0.36126893849521874,0,0,No Mapped POIs
+35,0.778323193323031,0,0,No Mapped POIs
+36,0.934946745030582,0,0,No Mapped POIs
+37,0.97085325651261,1,1.03,Low Density
+38,0.9873098794317245,2,2.03,Low Density
+39,0.9916366816109121,17,17.14,Very High Density
+40,0.5472467759506293,1,1.83,Low Density
+41,0.17242058969652652,0,0,No Mapped POIs
+53,0.3393191865435317,0,0,No Mapped POIs
+54,0.9452609161335825,0,0,No Mapped POIs
+55,1,1,1,Low Density
+56,1,10,10,High Density
+57,1,1,1,Low Density
+58,1,0,0,No Mapped POIs
+59,1,0,0,No Mapped POIs
+60,1,0,0,No Mapped POIs
+61,1,5,5,Moderate Density
+62,1,5,5,Moderate Density
+63,1,20,20,Very High Density
+64,1,14,14,High Density
+65,0.9221231077357381,3,3.25,Moderate Density
+66,0.4522701705121398,7,15.48,Very High Density
+67,0.046658134479549716,0,0,No Mapped POIs
+76,0.03469147937875986,0,0,No Mapped POIs
+77,0.6487665137348175,0,0,No Mapped POIs
+78,0.4951062968442738,2,4.04,Moderate Density
+79,0.4127469082233608,0,0,No Mapped POIs
+80,0.9868553354649767,0,0,No Mapped POIs
+81,1,2,2,Low Density
+82,1,1,1,Low Density
+83,1,2,2,Low Density
+84,1,12,12,High Density
+85,1,4,4,Moderate Density
+86,1,2,2,Low Density
+87,1,6,6,Moderate Density
+88,1,2,2,Low Density
+89,1,8,8,High Density
+90,0.9999089337036234,1,1,Low Density
+91,0.8096156741061061,0,0,No Mapped POIs
+100,0.07160311331339181,0,0,No Mapped POIs
+101,0.027893305034945252,0,0,No Mapped POIs
+104,0.1813910742494464,1,5.51,Moderate Density
+105,0.9680815798497796,14,14.46,High Density
+106,1,1,1,Low Density
+107,1,3,3,Moderate Density
+108,1,1,1,Low Density
+109,1,1,1,Low Density
+110,1,5,5,Moderate Density
+111,1,5,5,Moderate Density
+112,1,0,0,No Mapped POIs
+113,1,4,4,Moderate Density
+114,0.9494490593678355,1,1.05,Low Density
+115,0.4081615822044667,1,2.45,Moderate Density
+128,0.41526515166097877,2,4.82,Moderate Density
+129,0.9992903802806735,18,18.01,Very High Density
+130,1,4,4,Moderate Density
+131,1,2,2,Low Density
+132,1,9,9,High Density
+133,1,11,11,High Density
+134,1,24,24,Very High Density
+135,1,13,13,High Density
+136,1,1,1,Low Density
+137,1,11,11,High Density
+138,1,1,1,Low Density
+139,0.4209225259412602,0,0,No Mapped POIs
+151,0.002399980552710593,0,0,No Mapped POIs
+152,0.8295310091931224,5,6.03,Moderate Density
+153,1,2,2,Low Density
+154,1,4,4,Moderate Density
+155,1,10,10,High Density
+156,1,20,20,Very High Density
+157,1,24,24,Very High Density
+158,1,14,14,High Density
+159,1,1,1,Low Density
+160,1,2,2,Low Density
+161,1,9,9,High Density
+162,1,7,7,Moderate Density
+163,0.7943239886278827,2,2.52,Moderate Density
+165,0.01640500920223343,0,0,No Mapped POIs
+166,0.45594258337764443,0,0,No Mapped POIs
+167,0.5010286762512028,0,0,No Mapped POIs
+174,0.10146109657651187,0,0,No Mapped POIs
+175,0.8842674762063623,0,0,No Mapped POIs
+176,1,0,0,No Mapped POIs
+177,1,0,0,No Mapped POIs
+178,1,8,8,High Density
+179,1,7,7,Moderate Density
+180,1,28,28,Very High Density
+181,1,29,29,Very High Density
+182,1,46,46,Very High Density
+183,1,10,10,High Density
+184,1,10,10,High Density
+185,1,9,9,High Density
+186,1,1,1,Low Density
+187,0.986947513794791,0,0,No Mapped POIs
+188,0.373196174598543,0,0,No Mapped POIs
+189,0.734320009274453,0,0,No Mapped POIs
+190,1,0,0,No Mapped POIs
+191,0.9794615282154456,0,0,No Mapped POIs
+192,0.1909077657121569,0,0,No Mapped POIs
+195,0.02255957917676121,0,0,No Mapped POIs
+198,0.13623142063366994,0,0,No Mapped POIs
+199,1,0,0,No Mapped POIs
+200,1,0,0,No Mapped POIs
+201,1,0,0,No Mapped POIs
+202,1,7,7,Moderate Density
+203,1,9,9,High Density
+204,1,23,23,Very High Density
+205,1,12,12,High Density
+206,1,35,35,Very High Density
+207,1,4,4,Moderate Density
+208,1,1,1,Low Density
+209,1,1,1,Low Density
+210,1,0,0,No Mapped POIs
+211,1,0,0,No Mapped POIs
+212,0.9998080510350522,0,0,No Mapped POIs
+213,0.9968849581605792,0,0,No Mapped POIs
+214,0.5017992517728358,0,0,No Mapped POIs
+215,0.17521137787250848,1,5.71,Moderate Density
+216,2.505149379069917e-4,0,0,No Mapped POIs
+219,0.5407626966456203,0,0,No Mapped POIs
+220,0.6521105422657132,0,0,No Mapped POIs
+221,0.14014509192101657,0,0,No Mapped POIs
+222,0.31946980354397,0,0,No Mapped POIs
+223,0.9984948596149384,0,0,No Mapped POIs
+224,1,0,0,No Mapped POIs
+225,1,1,1,Low Density
+226,1,8,8,High Density
+227,1,19,19,Very High Density
+228,1,28,28,Very High Density
+229,1,29,29,Very High Density
+230,1,32,32,Very High Density
+231,1,10,10,High Density
+232,1,4,4,Moderate Density
+233,1,5,5,Moderate Density
+234,1,0,0,No Mapped POIs
+235,1,0,0,No Mapped POIs
+236,0.9978339733167887,0,0,No Mapped POIs
+237,0.4980427072632462,0,0,No Mapped POIs
+241,0.3564488933848143,0,0,No Mapped POIs
+242,0.6139044943507314,0,0,No Mapped POIs
+243,0.9139046321243047,0,0,No Mapped POIs
+244,1,1,1,Low Density
+245,1,1,1,Low Density
+246,1,5,5,Moderate Density
+247,0.949981550627172,0,0,No Mapped POIs
+248,0.7389429782878161,0,0,No Mapped POIs
+249,0.8476482106833011,0,0,No Mapped POIs
+250,1,1,1,Low Density
+251,1,0,0,No Mapped POIs
+252,1,28,28,Very High Density
+253,1,95,95,Very High Density
+254,1,25,25,Very High Density
+255,1,11,11,High Density
+256,1,2,2,Low Density
+257,1,7,7,Moderate Density
+258,1,10,10,High Density
+259,1,0,0,No Mapped POIs
+260,0.46924820402631023,0,0,No Mapped POIs
+265,0.6306656476176568,0,0,No Mapped POIs
+266,0.9625138794929982,0,0,No Mapped POIs
+267,0.7078417474536896,1,1.41,Low Density
+268,0.48482524471454325,1,2.06,Low Density
+269,0.2802879110715538,0,0,No Mapped POIs
+270,0.123587265584765,0,0,No Mapped POIs
+271,0.009746984237008729,0,0,No Mapped POIs
+273,0.004960806852668523,0,0,No Mapped POIs
+274,0.5600493445719649,1,1.79,Low Density
+275,1,3,3,Moderate Density
+276,1,6,6,Moderate Density
+277,1,224,224,Very High Density
+278,1,25,25,Very High Density
+279,1,9,9,High Density
+280,1,0,0,No Mapped POIs
+281,1,1,1,Low Density
+282,1,0,0,No Mapped POIs
+283,0.49617300702091865,0,0,No Mapped POIs
+284,2.8800201033439955e-4,0,0,No Mapped POIs
+289,2.0721361351944506e-4,0,0,No Mapped POIs
+290,0.00977880016078055,0,0,No Mapped POIs
+298,0.006271114901505411,0,0,No Mapped POIs
+299,0.6512503529587388,2,3.07,Moderate Density
+300,1,25,25,Very High Density
+301,1,51,51,Very High Density
+302,1,31,31,Very High Density
+303,1,14,14,High Density
+304,1,6,6,Moderate Density
+305,1,31,31,Very High Density
+306,0.8311525055075958,3,3.61,Moderate Density
+307,0.0076546386913382445,0,0,No Mapped POIs
+323,0.024338288635879755,0,0,No Mapped POIs
+324,0.8365691657707989,23,27.49,Very High Density
+325,1,20,20,Very High Density
+326,1,16,16,Very High Density
+327,1,5,5,Moderate Density
+328,1,10,10,High Density
+329,1,15,15,Very High Density
+330,0.4139503497431837,11,26.57,Very High Density
+348,0.3829046225235164,2,5.22,Moderate Density
+349,1,16,16,Very High Density
+350,1,8,8,High Density
+351,1,15,15,Very High Density
+352,1,9,9,High Density
+353,0.9824189724787176,51,51.91,Very High Density
+354,0.11194282918125019,0,0,No Mapped POIs
+372,0.12364166869548894,0,0,No Mapped POIs
+373,1,3,3,Moderate Density
+374,1,8,8,High Density
+375,1,11,11,High Density
+376,1,7,7,Moderate Density
+377,0.5659065964309983,21,37.11,Very High Density
+396,6.0994774067774416e-5,0,0,No Mapped POIs
+397,0.6223298930939436,0,0,No Mapped POIs
+398,1,7,7,Moderate Density
+399,1,24,24,Very High Density
+400,1,16,16,Very High Density
+401,0.32324024195732176,0,0,No Mapped POIs
+421,0.03566304507523775,0,0,No Mapped POIs
+422,0.8886915508141816,2,2.25,Moderate Density
+423,1,0,0,No Mapped POIs
+424,1,10,10,High Density
+425,0.34198645224821567,0,0,No Mapped POIs
+446,0.27336718761610984,1,3.66,Moderate Density
+447,0.4162153449768126,0,0,No Mapped POIs
+448,0.43731044976043704,0,0,No Mapped POIs
+449,0.13226334271636606,0,0,No Mapped POIs

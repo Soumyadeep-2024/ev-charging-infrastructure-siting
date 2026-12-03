@@ -78,3 +78,13 @@ desktop.ini
 
 .vscode/
 .idea/
+
+# ============================================================
+# GENERATED OUTPUTS - TRACK ALL
+# ============================================================
+
+# Track all generated figures, tables and maps
+!outputs/
+!outputs/figures/
+!outputs/tables/
+!outputs/maps/

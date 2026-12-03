@@ -1,0 +1,7 @@
+"dataset","total_features","missing_names","missing_name_percentage"
+"Roads",32582,28583,87.73
+"Transport",419,15,3.58
+"POIs",1680,247,14.7
+"Traffic",721,688,95.42
+"Railways",730,432,59.18
+"Landuse",2381,2102,88.28

@@ -1,0 +1,13 @@
+parameter,value
+Total study grid cells,239
+Total candidate grid cells,225
+Grid cells with existing mapped stations,14
+Top candidate locations selected,20
+Top priority locations selected,5
+Minimum candidate suitability score,0.25
+Maximum candidate suitability score,0.642794122436439
+Mean candidate suitability score,0.366784960300311
+Top-ranked grid ID,182
+Top-ranked suitability score,0.642794122436439
+Top-ranked longitude,88.3646147753291
+Top-ranked latitude,22.5198335898245

@@ -1,0 +1,93 @@
+activity_category,fclass,poi_count,category_percentage
+Food and Hospitality,restaurant,180,38.05
+Healthcare,hospital,147,45.37
+Healthcare,clinic,104,32.1
+Financial Services,bank,102,52.04
+Financial Services,atm,94,47.96
+Food and Hospitality,fast_food,84,17.76
+Food and Hospitality,cafe,75,15.86
+Food and Hospitality,hotel,74,15.64
+Retail and Shopping,clothes,54,27.98
+Healthcare,pharmacy,52,16.05
+Education and Learning,school,50,55.56
+Public and Civic Services,toilet,44,27.33
+Education and Learning,college,27,30
+Tourism and Culture,tourist_info,26,19.4
+Public and Civic Services,police,25,15.53
+Tourism and Culture,attraction,25,18.66
+Public and Civic Services,drinking_water,24,14.91
+Retail and Shopping,supermarket,23,11.92
+Tourism and Culture,artwork,23,17.16
+Recreation and Open Spaces,park,22,33.33
+Tourism and Culture,cinema,21,15.67
+Public and Civic Services,post_office,19,11.8
+Food and Hospitality,guesthouse,17,3.59
+Recreation and Open Spaces,bench,17,25.76
+Recreation and Open Spaces,playground,15,22.73
+Retail and Shopping,jeweller,14,7.25
+Tourism and Culture,museum,14,10.45
+Retail and Shopping,computer_shop,13,6.74
+Food and Hospitality,hostel,12,2.54
+Tourism and Culture,memorial,12,8.96
+Retail and Shopping,convenience,11,5.7
+Food and Hospitality,bakery,10,2.11
+Healthcare,optician,10,3.09
+Mobility and Automotive,car_dealership,10,90.91
+Personal and Professional Services,hairdresser,10,37.04
+Retail and Shopping,mobile_phone_shop,10,5.18
+Food and Hospitality,beverages,9,1.9
+Personal and Professional Services,beauty_shop,9,33.33
+Public and Civic Services,community_centre,9,5.59
+Public and Civic Services,consulate,9,5.59
+Retail and Shopping,bookshop,9,4.66
+Retail and Shopping,marketplace,9,4.66
+Public and Civic Services,fountain,8,4.97
+Retail and Shopping,department_store,8,4.15
+Retail and Shopping,shoe_shop,8,4.15
+Education and Learning,library,6,6.67
+Food and Hospitality,bar,6,1.27
+Recreation and Open Spaces,fitness_centre,6,9.09
+Other Activities,tower,5,100
+Public and Civic Services,courthouse,5,3.11
+Retail and Shopping,sports_shop,5,2.59
+Tourism and Culture,monument,5,3.73
+Education and Learning,university,4,4.44
+Healthcare,chemist,4,1.23
+Healthcare,dentist,4,1.23
+Public and Civic Services,post_box,4,2.48
+Public and Civic Services,shelter,4,2.48
+Retail and Shopping,florist,4,2.07
+Retail and Shopping,furniture_shop,4,2.07
+Retail and Shopping,greengrocer,4,2.07
+Retail and Shopping,toy_shop,4,2.07
+Tourism and Culture,theatre,4,2.99
+Education and Learning,kindergarten,3,3.33
+Food and Hospitality,pub,3,0.63
+Personal and Professional Services,laundry,3,11.11
+Personal and Professional Services,travel_agent,3,11.11
+Public and Civic Services,camera_surveillance,3,1.86
+Public and Civic Services,fire_station,3,1.86
+Retail and Shopping,butcher,3,1.55
+Retail and Shopping,gift_shop,3,1.55
+Food and Hospitality,food_court,2,0.42
+Healthcare,doctors,2,0.62
+Personal and Professional Services,vending_machine,2,7.41
+Public and Civic Services,embassy,2,1.24
+Recreation and Open Spaces,theme_park,2,3.03
+Retail and Shopping,mall,2,1.04
+Retail and Shopping,stationery,2,1.04
+Tourism and Culture,arts_centre,2,1.49
+Food and Hospitality,nightclub,1,0.21
+Healthcare,nursing_home,1,0.31
+Mobility and Automotive,bicycle_shop,1,9.09
+Public and Civic Services,graveyard,1,0.62
+Public and Civic Services,town_hall,1,0.62
+Recreation and Open Spaces,pitch,1,1.52
+Recreation and Open Spaces,sports_centre,1,1.52
+Recreation and Open Spaces,swimming_pool,1,1.52
+Recreation and Open Spaces,zoo,1,1.52
+Retail and Shopping,doityourself,1,0.52
+Retail and Shopping,general,1,0.52
+Retail and Shopping,outdoor_shop,1,0.52
+Tourism and Culture,castle,1,0.75
+Tourism and Culture,viewpoint,1,0.75

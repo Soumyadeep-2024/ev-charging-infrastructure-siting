@@ -1,0 +1,23 @@
+grid_id,scenario_count,scenarios,best_rank,average_rank,average_suitability_score
+182,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,1,1,0.6264994795792957
+180,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,2,2.25,0.6113029843298347
+353,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,2,3.25,0.5999444793137961
+305,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,3,3.5,0.5928032711132085
+329,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,5,5.25,0.5586830670469309
+377,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,5,7,0.5451592313330865
+113,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,6,7.25,0.5420520574448042
+111,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,6,7.25,0.5415202462979374
+301,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,7,12.5,0.5088695948580413
+354,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,8,9.75,0.5343212704482198
+330,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,10,11,0.5175325191340668
+183,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,10,11.25,0.5167123675580266
+302,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,12,13,0.5106866329178109
+184,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,12,13.5,0.5082903526151967
+129,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,15,15.25,0.5010994968110165
+399,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,16,17,0.49633227083179443
+209,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,16,17.25,0.49461443290763063
+254,4,Activity_Centre_Priority; Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,18,19.5,0.48320390488494513
+307,3,Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,10,15.333333333333334,0.5333333333333333
+112,3,Charging_Gap_Priority; Equal_Weights; Road_Accessibility_Priority,19,19,0.5120790725033597
+253,1,Activity_Centre_Priority,11,11,0.4449228988147731
+324,1,Activity_Centre_Priority,19,19,0.4098635879933612

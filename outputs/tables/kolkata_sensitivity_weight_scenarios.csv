@@ -1,0 +1,5 @@
+scenario,road_density_norm,poi_density_norm,transport_density_norm,charging_gap_norm,weight_total
+Equal_Weights,0.25,0.25,0.25,0.25,1
+Road_Accessibility_Priority,0.35,0.25,0.25,0.15,1
+Activity_Centre_Priority,0.2,0.4,0.2,0.2,1
+Charging_Gap_Priority,0.2,0.2,0.2,0.4,1

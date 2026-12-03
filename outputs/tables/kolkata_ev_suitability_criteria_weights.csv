@@ -1,0 +1,5 @@
+indicator,indicator_name,description,direction,weight
+road_density_norm,Road Network Density,Normalised road network length per unit area,Positive,0.25
+poi_density_norm,POI Density,Normalised points of interest per unit area,Positive,0.25
+transport_density_norm,Public Transport Density,Normalised public transport facilities per unit area,Positive,0.25
+charging_gap_norm,Existing Charging Gap,Inverse measure of existing charging coverage,Positive,0.25

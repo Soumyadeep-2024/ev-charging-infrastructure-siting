@@ -1,0 +1,15 @@
+file_name,file_path,exists
+kolkata_final_suitability_class_summary.csv,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/tables/kolkata_final_suitability_class_summary.csv,TRUE
+kolkata_top20_candidate_locations_coordinates.csv,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/tables/kolkata_top20_candidate_locations_coordinates.csv,TRUE
+kolkata_all_candidate_locations_ranked.csv,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/tables/kolkata_all_candidate_locations_ranked.csv,TRUE
+kolkata_final_candidate_location_summary.csv,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/tables/kolkata_final_candidate_location_summary.csv,TRUE
+kolkata_section46_final_validation.csv,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/tables/kolkata_section46_final_validation.csv,TRUE
+kolkata_final_suitability_class_map.png,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/figures/kolkata_final_suitability_class_map.png,TRUE
+kolkata_top20_candidate_locations_map.png,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/figures/kolkata_top20_candidate_locations_map.png,TRUE
+kolkata_top5_priority_candidate_locations_map.png,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/figures/kolkata_top5_priority_candidate_locations_map.png,TRUE
+kolkata_top_candidate_spatial_distribution.png,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/figures/kolkata_top_candidate_spatial_distribution.png,TRUE
+kolkata_top20_candidate_suitability_scores.png,D:/ev charging infra city/ev-charging-infrastructure-siting/outputs/figures/kolkata_top20_candidate_suitability_scores.png,TRUE
+kolkata_all_ranked_candidate_grid_cells.gpkg,D:/ev charging infra city/ev-charging-infrastructure-siting/data/processed/kolkata_all_ranked_candidate_grid_cells.gpkg,TRUE
+kolkata_top20_candidate_locations.gpkg,D:/ev charging infra city/ev-charging-infrastructure-siting/data/processed/kolkata_top20_candidate_locations.gpkg,TRUE
+kolkata_top5_priority_locations.gpkg,D:/ev charging infra city/ev-charging-infrastructure-siting/data/processed/kolkata_top5_priority_locations.gpkg,TRUE
+kolkata_final_suitability_grid_section46.gpkg,D:/ev charging infra city/ev-charging-infrastructure-siting/data/processed/kolkata_final_suitability_grid_section46.gpkg,TRUE

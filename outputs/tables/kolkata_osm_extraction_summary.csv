@@ -1,0 +1,7 @@
+"layer","source_layer","features_extracted"
+"Roads","gis_osm_roads_free",32582
+"Transport","gis_osm_transport_free",419
+"POIs","gis_osm_pois_free",1680
+"Traffic","gis_osm_traffic_free",721
+"Railways","gis_osm_railways_free",730
+"Landuse","gis_osm_landuse_a_free",2381

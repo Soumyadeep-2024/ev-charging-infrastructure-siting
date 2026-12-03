@@ -1,0 +1,13 @@
+validation_parameter,value
+Total grid cells,239
+Unique grid IDs,239
+Total candidate grid cells,225
+Total road network length (km),3962.711019329257
+Total POIs,1680
+Total public transport facilities,419
+Existing charging stations inside boundary,17
+Normalised indicators,4
+Missing suitability scores,0
+Minimum suitability score,0.12335207506821444
+Maximum suitability score,0.6427941224364386
+Baseline weight total,1

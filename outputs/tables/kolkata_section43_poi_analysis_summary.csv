@@ -1,0 +1,12 @@
+metric,value
+Total POIs,1680
+Distinct POI classifications,92
+Activity categories,11
+Grid cells,239
+Grid cells with POIs,142
+Grid cells without mapped POIs,97
+Average grid area (sq. km),0.7689
+Mean POI density per sq. km,12.41
+Median POI density per sq. km,7
+Maximum POI density per sq. km,224
+Unassigned POIs,0

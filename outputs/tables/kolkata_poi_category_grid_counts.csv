@@ -1,0 +1,520 @@
+grid_id,activity_category,category_poi_count
+8,Financial Services,1
+8,Healthcare,1
+8,Retail and Shopping,2
+9,Healthcare,1
+14,Financial Services,1
+15,Financial Services,1
+32,Financial Services,1
+32,Healthcare,1
+32,Retail and Shopping,1
+37,Education and Learning,1
+38,Financial Services,1
+38,Public and Civic Services,1
+39,Education and Learning,3
+39,Financial Services,1
+39,Food and Hospitality,3
+39,Healthcare,3
+39,Recreation and Open Spaces,6
+39,Retail and Shopping,1
+40,Healthcare,1
+55,Recreation and Open Spaces,1
+56,Financial Services,1
+56,Food and Hospitality,1
+56,Healthcare,3
+56,Recreation and Open Spaces,5
+57,Education and Learning,1
+61,Education and Learning,1
+61,Financial Services,1
+61,Healthcare,2
+61,Retail and Shopping,1
+62,Financial Services,1
+62,Healthcare,2
+62,Retail and Shopping,2
+63,Education and Learning,1
+63,Financial Services,4
+63,Food and Hospitality,7
+63,Healthcare,3
+63,Recreation and Open Spaces,1
+63,Retail and Shopping,4
+64,Education and Learning,1
+64,Financial Services,1
+64,Food and Hospitality,6
+64,Healthcare,2
+64,Public and Civic Services,1
+64,Retail and Shopping,3
+65,Financial Services,1
+65,Food and Hospitality,2
+66,Financial Services,4
+66,Food and Hospitality,2
+66,Retail and Shopping,1
+78,Food and Hospitality,2
+81,Food and Hospitality,1
+81,Recreation and Open Spaces,1
+82,Healthcare,1
+83,Healthcare,1
+83,Public and Civic Services,1
+84,Education and Learning,4
+84,Financial Services,4
+84,Healthcare,2
+84,Public and Civic Services,2
+85,Education and Learning,1
+85,Healthcare,1
+85,Tourism and Culture,2
+86,Education and Learning,1
+86,Healthcare,1
+87,Food and Hospitality,1
+87,Healthcare,3
+87,Recreation and Open Spaces,1
+87,Retail and Shopping,1
+88,Healthcare,1
+88,Retail and Shopping,1
+89,Education and Learning,1
+89,Food and Hospitality,1
+89,Healthcare,4
+89,Public and Civic Services,1
+89,Retail and Shopping,1
+90,Healthcare,1
+104,Healthcare,1
+105,Education and Learning,3
+105,Food and Hospitality,3
+105,Healthcare,4
+105,Public and Civic Services,1
+105,Recreation and Open Spaces,1
+105,Tourism and Culture,2
+106,Healthcare,1
+107,Education and Learning,1
+107,Recreation and Open Spaces,1
+107,Retail and Shopping,1
+108,Retail and Shopping,1
+109,Healthcare,1
+110,Financial Services,2
+110,Food and Hospitality,1
+110,Healthcare,1
+110,Other Activities,1
+111,Education and Learning,2
+111,Food and Hospitality,1
+111,Recreation and Open Spaces,1
+111,Retail and Shopping,1
+113,Financial Services,1
+113,Recreation and Open Spaces,3
+114,Healthcare,1
+115,Financial Services,1
+128,Food and Hospitality,1
+128,Retail and Shopping,1
+129,Financial Services,2
+129,Food and Hospitality,4
+129,Healthcare,4
+129,Public and Civic Services,1
+129,Recreation and Open Spaces,3
+129,Retail and Shopping,3
+129,Tourism and Culture,1
+130,Healthcare,2
+130,Personal and Professional Services,1
+130,Retail and Shopping,1
+131,Healthcare,1
+131,Recreation and Open Spaces,1
+132,Food and Hospitality,1
+132,Healthcare,5
+132,Public and Civic Services,1
+132,Tourism and Culture,2
+133,Financial Services,2
+133,Food and Hospitality,5
+133,Public and Civic Services,1
+133,Recreation and Open Spaces,3
+134,Education and Learning,1
+134,Food and Hospitality,6
+134,Healthcare,5
+134,Public and Civic Services,2
+134,Recreation and Open Spaces,1
+134,Retail and Shopping,7
+134,Tourism and Culture,2
+135,Education and Learning,6
+135,Food and Hospitality,2
+135,Healthcare,2
+135,Personal and Professional Services,2
+135,Retail and Shopping,1
+136,Education and Learning,1
+137,Education and Learning,1
+137,Financial Services,1
+137,Healthcare,1
+137,Retail and Shopping,2
+137,Tourism and Culture,6
+138,Retail and Shopping,1
+152,Education and Learning,1
+152,Healthcare,2
+152,Public and Civic Services,2
+153,Healthcare,1
+153,Tourism and Culture,1
+154,Healthcare,2
+154,Public and Civic Services,1
+154,Recreation and Open Spaces,1
+155,Financial Services,2
+155,Food and Hospitality,1
+155,Healthcare,3
+155,Public and Civic Services,3
+155,Tourism and Culture,1
+156,Food and Hospitality,11
+156,Healthcare,6
+156,Personal and Professional Services,2
+156,Tourism and Culture,1
+157,Education and Learning,1
+157,Financial Services,1
+157,Food and Hospitality,5
+157,Healthcare,3
+157,Public and Civic Services,4
+157,Recreation and Open Spaces,9
+157,Tourism and Culture,1
+158,Food and Hospitality,7
+158,Healthcare,4
+158,Retail and Shopping,2
+158,Tourism and Culture,1
+159,Healthcare,1
+160,Education and Learning,1
+160,Food and Hospitality,1
+161,Financial Services,1
+161,Food and Hospitality,5
+161,Healthcare,3
+162,Financial Services,5
+162,Food and Hospitality,1
+162,Mobility and Automotive,1
+163,Financial Services,1
+163,Healthcare,1
+178,Education and Learning,1
+178,Financial Services,1
+178,Healthcare,2
+178,Public and Civic Services,1
+178,Recreation and Open Spaces,1
+178,Retail and Shopping,1
+178,Tourism and Culture,1
+179,Food and Hospitality,4
+179,Public and Civic Services,2
+179,Retail and Shopping,1
+180,Financial Services,4
+180,Food and Hospitality,8
+180,Healthcare,9
+180,Public and Civic Services,3
+180,Tourism and Culture,4
+181,Education and Learning,1
+181,Financial Services,2
+181,Food and Hospitality,7
+181,Healthcare,15
+181,Retail and Shopping,4
+182,Education and Learning,3
+182,Financial Services,3
+182,Food and Hospitality,25
+182,Healthcare,10
+182,Public and Civic Services,2
+182,Retail and Shopping,3
+183,Education and Learning,1
+183,Financial Services,3
+183,Food and Hospitality,1
+183,Healthcare,4
+183,Personal and Professional Services,1
+184,Financial Services,1
+184,Food and Hospitality,1
+184,Healthcare,6
+184,Personal and Professional Services,1
+184,Public and Civic Services,1
+185,Food and Hospitality,4
+185,Healthcare,2
+185,Recreation and Open Spaces,1
+185,Retail and Shopping,1
+185,Tourism and Culture,1
+186,Tourism and Culture,1
+202,Food and Hospitality,1
+202,Healthcare,4
+202,Public and Civic Services,1
+202,Retail and Shopping,1
+203,Personal and Professional Services,3
+203,Public and Civic Services,3
+203,Recreation and Open Spaces,1
+203,Tourism and Culture,2
+204,Education and Learning,6
+204,Financial Services,1
+204,Food and Hospitality,3
+204,Healthcare,8
+204,Public and Civic Services,3
+204,Retail and Shopping,1
+204,Tourism and Culture,1
+205,Food and Hospitality,7
+205,Healthcare,2
+205,Public and Civic Services,2
+205,Retail and Shopping,1
+206,Education and Learning,7
+206,Food and Hospitality,10
+206,Healthcare,6
+206,Public and Civic Services,4
+206,Recreation and Open Spaces,1
+206,Retail and Shopping,5
+206,Tourism and Culture,2
+207,Education and Learning,1
+207,Financial Services,1
+207,Food and Hospitality,1
+207,Recreation and Open Spaces,1
+208,Healthcare,1
+209,Food and Hospitality,1
+215,Education and Learning,1
+225,Retail and Shopping,1
+226,Food and Hospitality,2
+226,Healthcare,2
+226,Retail and Shopping,2
+226,Tourism and Culture,2
+227,Public and Civic Services,4
+227,Tourism and Culture,15
+228,Financial Services,1
+228,Food and Hospitality,10
+228,Healthcare,5
+228,Public and Civic Services,8
+228,Recreation and Open Spaces,1
+228,Retail and Shopping,2
+228,Tourism and Culture,1
+229,Financial Services,2
+229,Food and Hospitality,15
+229,Healthcare,7
+229,Mobility and Automotive,1
+229,Personal and Professional Services,1
+229,Retail and Shopping,2
+229,Tourism and Culture,1
+230,Financial Services,8
+230,Food and Hospitality,11
+230,Healthcare,8
+230,Mobility and Automotive,1
+230,Retail and Shopping,2
+230,Tourism and Culture,2
+231,Food and Hospitality,1
+231,Healthcare,8
+231,Personal and Professional Services,1
+232,Food and Hospitality,2
+232,Healthcare,2
+233,Food and Hospitality,2
+233,Healthcare,1
+233,Public and Civic Services,1
+233,Tourism and Culture,1
+244,Healthcare,1
+245,Healthcare,1
+246,Food and Hospitality,1
+246,Healthcare,2
+246,Retail and Shopping,2
+250,Financial Services,1
+252,Education and Learning,1
+252,Financial Services,5
+252,Food and Hospitality,4
+252,Healthcare,1
+252,Personal and Professional Services,1
+252,Public and Civic Services,7
+252,Tourism and Culture,9
+253,Education and Learning,1
+253,Financial Services,11
+253,Food and Hospitality,30
+253,Healthcare,11
+253,Personal and Professional Services,4
+253,Public and Civic Services,10
+253,Retail and Shopping,24
+253,Tourism and Culture,4
+254,Education and Learning,1
+254,Financial Services,5
+254,Food and Hospitality,5
+254,Healthcare,3
+254,Mobility and Automotive,1
+254,Public and Civic Services,6
+254,Recreation and Open Spaces,1
+254,Retail and Shopping,2
+254,Tourism and Culture,1
+255,Financial Services,1
+255,Healthcare,3
+255,Personal and Professional Services,1
+255,Public and Civic Services,4
+255,Recreation and Open Spaces,1
+255,Retail and Shopping,1
+256,Food and Hospitality,2
+257,Food and Hospitality,1
+257,Public and Civic Services,5
+257,Tourism and Culture,1
+258,Financial Services,1
+258,Food and Hospitality,5
+258,Mobility and Automotive,2
+258,Public and Civic Services,1
+258,Retail and Shopping,1
+267,Public and Civic Services,1
+268,Healthcare,1
+274,Financial Services,1
+275,Tourism and Culture,3
+276,Retail and Shopping,2
+276,Tourism and Culture,4
+277,Education and Learning,2
+277,Financial Services,35
+277,Food and Hospitality,131
+277,Healthcare,9
+277,Mobility and Automotive,4
+277,Personal and Professional Services,5
+277,Public and Civic Services,13
+277,Retail and Shopping,22
+277,Tourism and Culture,3
+278,Education and Learning,1
+278,Financial Services,4
+278,Food and Hospitality,9
+278,Healthcare,4
+278,Public and Civic Services,1
+278,Recreation and Open Spaces,1
+278,Retail and Shopping,4
+278,Tourism and Culture,1
+279,Education and Learning,1
+279,Financial Services,2
+279,Food and Hospitality,2
+279,Healthcare,3
+279,Tourism and Culture,1
+281,Financial Services,1
+299,Public and Civic Services,1
+299,Tourism and Culture,1
+300,Financial Services,2
+300,Food and Hospitality,2
+300,Mobility and Automotive,1
+300,Other Activities,4
+300,Public and Civic Services,6
+300,Tourism and Culture,10
+301,Financial Services,4
+301,Food and Hospitality,19
+301,Healthcare,5
+301,Personal and Professional Services,1
+301,Public and Civic Services,5
+301,Retail and Shopping,14
+301,Tourism and Culture,3
+302,Education and Learning,2
+302,Financial Services,4
+302,Healthcare,14
+302,Public and Civic Services,6
+302,Recreation and Open Spaces,1
+302,Retail and Shopping,2
+302,Tourism and Culture,2
+303,Financial Services,3
+303,Food and Hospitality,6
+303,Public and Civic Services,4
+303,Retail and Shopping,1
+304,Financial Services,1
+304,Food and Hospitality,2
+304,Retail and Shopping,1
+304,Tourism and Culture,2
+305,Education and Learning,4
+305,Financial Services,3
+305,Food and Hospitality,4
+305,Healthcare,9
+305,Public and Civic Services,1
+305,Recreation and Open Spaces,9
+305,Tourism and Culture,1
+306,Healthcare,2
+306,Tourism and Culture,1
+324,Education and Learning,1
+324,Financial Services,3
+324,Food and Hospitality,1
+324,Public and Civic Services,8
+324,Recreation and Open Spaces,1
+324,Retail and Shopping,2
+324,Tourism and Culture,7
+325,Education and Learning,1
+325,Financial Services,6
+325,Food and Hospitality,4
+325,Healthcare,3
+325,Public and Civic Services,1
+325,Retail and Shopping,3
+325,Tourism and Culture,2
+326,Financial Services,3
+326,Food and Hospitality,3
+326,Healthcare,2
+326,Public and Civic Services,3
+326,Retail and Shopping,4
+326,Tourism and Culture,1
+327,Healthcare,3
+327,Public and Civic Services,1
+327,Recreation and Open Spaces,1
+328,Food and Hospitality,1
+328,Healthcare,4
+328,Recreation and Open Spaces,1
+328,Retail and Shopping,2
+328,Tourism and Culture,2
+329,Education and Learning,1
+329,Financial Services,2
+329,Healthcare,5
+329,Public and Civic Services,4
+329,Retail and Shopping,3
+330,Financial Services,1
+330,Food and Hospitality,3
+330,Retail and Shopping,4
+330,Tourism and Culture,3
+348,Food and Hospitality,1
+348,Retail and Shopping,1
+349,Financial Services,2
+349,Food and Hospitality,2
+349,Healthcare,4
+349,Recreation and Open Spaces,1
+349,Retail and Shopping,4
+349,Tourism and Culture,3
+350,Education and Learning,1
+350,Financial Services,1
+350,Healthcare,3
+350,Retail and Shopping,1
+350,Tourism and Culture,2
+351,Education and Learning,4
+351,Financial Services,1
+351,Healthcare,4
+351,Public and Civic Services,2
+351,Retail and Shopping,1
+351,Tourism and Culture,3
+352,Education and Learning,2
+352,Financial Services,3
+352,Food and Hospitality,1
+352,Healthcare,2
+352,Public and Civic Services,1
+353,Education and Learning,2
+353,Financial Services,7
+353,Food and Hospitality,12
+353,Healthcare,10
+353,Public and Civic Services,4
+353,Recreation and Open Spaces,1
+353,Retail and Shopping,15
+373,Healthcare,2
+373,Public and Civic Services,1
+374,Education and Learning,2
+374,Financial Services,1
+374,Food and Hospitality,2
+374,Healthcare,3
+375,Education and Learning,2
+375,Financial Services,1
+375,Food and Hospitality,2
+375,Healthcare,1
+375,Public and Civic Services,2
+375,Retail and Shopping,2
+375,Tourism and Culture,1
+376,Education and Learning,1
+376,Financial Services,3
+376,Healthcare,2
+376,Public and Civic Services,1
+377,Financial Services,7
+377,Food and Hospitality,4
+377,Healthcare,3
+377,Public and Civic Services,3
+377,Retail and Shopping,3
+377,Tourism and Culture,1
+398,Healthcare,2
+398,Public and Civic Services,1
+398,Tourism and Culture,4
+399,Financial Services,1
+399,Food and Hospitality,9
+399,Healthcare,9
+399,Personal and Professional Services,1
+399,Recreation and Open Spaces,1
+399,Retail and Shopping,2
+399,Tourism and Culture,1
+400,Education and Learning,5
+400,Food and Hospitality,4
+400,Healthcare,2
+400,Personal and Professional Services,1
+400,Retail and Shopping,4
+422,Tourism and Culture,2
+424,Financial Services,1
+424,Food and Hospitality,4
+424,Personal and Professional Services,1
+424,Public and Civic Services,1
+424,Recreation and Open Spaces,2
+424,Tourism and Culture,1
+446,Education and Learning,1

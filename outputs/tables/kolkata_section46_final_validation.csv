@@ -1,0 +1,11 @@
+validation_parameter,result
+Total grid cells,239
+Unique grid IDs,239
+Candidate grid cells,225
+Top 20 candidate locations,20
+Top 5 priority locations,5
+Missing candidate coordinates,0
+Missing suitability scores,0
+Candidate scores in descending order,1
+Candidate cells have zero mapped stations,1
+Suitability classes generated,5

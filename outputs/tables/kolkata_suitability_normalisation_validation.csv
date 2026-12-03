@@ -1,0 +1,6 @@
+indicator,minimum,maximum,missing_values
+road_density_norm,0,1,0
+poi_density_norm,0,1,0
+transport_density_norm,0,1,0
+existing_charging_coverage_norm,0,1,0
+charging_gap_norm,0,1,0

@@ -1,0 +1,5 @@
+scenario,total_weight,spearman_correlation_with_baseline
+Equal_Weights,1,1
+Road_Accessibility_Priority,1,0.9749147147780824
+Activity_Centre_Priority,1,0.99556341000211
+Charging_Gap_Priority,1,0.9779893789125694
